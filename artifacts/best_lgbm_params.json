@@ -1,0 +1,18 @@
+{
+    "boosting_type": "gbdt",
+    "colsample_bytree": 0.3404364833085988,
+    "learning_rate": 0.02427415137230485,
+    "max_depth": 10,
+    "metric": "auc",
+    "min_child_samples": 20,
+    "n_estimators": 5000,
+    "n_jobs": -1,
+    "num_leaves": 15,
+    "objective": "binary",
+    "random_state": 42,
+    "reg_alpha": 0.23117611486555223,
+    "reg_lambda": 0.12989367957870163,
+    "scale_pos_weight": 8.95148650329643,
+    "subsample": 0.6281619870243875,
+    "verbose": -1
+}
