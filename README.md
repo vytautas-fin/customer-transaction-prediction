@@ -1,4 +1,8 @@
 # Santander Customer Transaction Prediction
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Machine learning](https://img.shields.io/badge/Machine_Learning-0078D4?style=for-the-badge)
+![Classification](https://img.shields.io/badge/Classification-BEB7A4?style=for-the-badge)
 
 ### Can we identify a customer who will make a transaction? Let's dive in!
 
