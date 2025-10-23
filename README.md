@@ -23,6 +23,13 @@
 
 This project tackles a critical business challenge for Santander Bank: **predicting which customers will make a specific transaction in the future**. Using machine learning to solve this binary classification problem enables the bank to better serve customers and optimize their financial services.
 
+> **What is a transaction?**
+> 
+> A transaction is a **specific, high-value conversion event** that the business want to promote. In the context of Santander Bank, a transaction could represent:
+> - **Purchasing a new product**: Applying for and getting a new loan, opening a new credit card, or buying an investment product.
+> - **Subscribing to a new service**: Enrolling in a wealth management program or a premium account tier.
+> - **A significant account action**: Making a large, first-time deposit into a new savings or investment account.
+
 ## 🎯 Why This Matters
 
 ### Business Impact
